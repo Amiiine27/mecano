@@ -1,0 +1,20 @@
+{
+  "name": "Mon Mécano",
+  "short_name": "Mécano",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f0",
+  "theme_color": "#facc15",
+  "icons": [
+    {
+      "src": "/img-192.JPG",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img-512.JPG",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
