@@ -2,6 +2,7 @@ import { int, text, sqliteTable } from "drizzle-orm/sqlite-core";
 
 export const skills = sqliteTable("skills", {
   id: int("id").primaryKey({ autoIncrement: true }),
+  category: text("category").notNull().default("maintenance"),
   label: text("label").notNull(),
   description: text("description").notNull(),
   icon: text("icon").notNull(),
